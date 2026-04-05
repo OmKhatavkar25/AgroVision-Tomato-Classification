@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+        ripe     0.7803    0.8583    0.8175       120
+      unripe     0.8824    1.0000    0.9375       120
+       spoil     0.8370    0.6417    0.7264       120
+
+    accuracy                         0.8333       360
+   macro avg     0.8332    0.8333    0.8271       360
+weighted avg     0.8332    0.8333    0.8271       360
